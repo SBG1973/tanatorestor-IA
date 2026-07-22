@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #F4F1EA;
+    color: #1A1A1A;
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: 'Playfair Display', 'Newsreader', Georgia, serif;
+  }
+}
+
+.font-newsreader {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #1A1A1A;
+  box-shadow: 3px 3px 0px #1A1A1A;
+}
+
+.editorial-card-dim {
+  background-color: #EAE7DF;
+  border: 1px solid #1A1A1A;
+}
+
+.editorial-tag {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}

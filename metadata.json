@@ -1,0 +1,6 @@
+{
+  "name": "TanaAssist AI",
+  "description": "Asistente inteligente para la preparación e informes tanatológicos con inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
